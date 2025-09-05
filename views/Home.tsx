@@ -1,4 +1,3 @@
-
 import React, { useEffect, useState } from 'react';
 import { View, Text, TouchableOpacity, StyleSheet, Image } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
@@ -13,7 +12,7 @@ export default function Home() {
 
   async function buscaDados() {
     try {
-      const response = await api.get('finance?key=657cb0c7');
+      const response = await api.get('finance?key=54145885');
       const resultados = response.data.results;
 
       setDolar(resultados.currencies.USD.buy);
@@ -33,7 +32,7 @@ export default function Home() {
 
   return (
     <View style={styles.bloco}>
-      <Image source={require('../assets/img/logo.png')} style={styles.logo} />
+      <Image source={require('../assets/img/dinheiro.png')} style={styles.logo} />
 
       <Text style={styles.Texto}>Bem vindo ao App Financeiro!</Text>
 
@@ -86,5 +85,5 @@ const styles = StyleSheet.create({
   text: {
     marginBottom: 15,
     fontSize: 30,
-  },
-});
+  }
+})
