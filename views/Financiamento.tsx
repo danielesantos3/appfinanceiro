@@ -26,7 +26,7 @@ export default function Financiamento(){
   
   return(
         <View style={styles.bloco}>
-          <Image source={require('../assets/img/logo.png')} style={styles.logo} />
+           <Image source={require('../img/dinheiro.png')} style={styles.dinheiro} />
           <Text style={styles.text}>Financiamentos</Text>
 
           <Text style={styles.label}>Valor a ser financiado:</Text>
@@ -81,7 +81,7 @@ const styles = StyleSheet.create({
     fontSize: 24,
     textAlign: 'center',
   },
-  logo: {
+  dinheiro: {
     marginBottom: 35,
     height: '20%',
     width: '35%'

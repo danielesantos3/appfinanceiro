@@ -32,7 +32,7 @@ export default function Home() {
 
   return (
     <View style={styles.bloco}>
-      <Image source={require('../assets/img/dinheiro.png')} style={styles.logo} />
+        <Image source={require('../img/dinheiro.png')} style={styles.dinheiro} />
 
       <Text style={styles.Texto}>Bem vindo ao App Financeiro!</Text>
 
@@ -60,10 +60,11 @@ const styles = StyleSheet.create({
     flex: 1,
     alignItems: 'center',
     justifyContent: 'center',
-    backgroundColor: '#fff2d3ff',
+    backgroundColor: '#ffffffff',
   },
   Texto: {
     fontSize: 30,
+    textAlign:'center'
   },
   btn: {
     backgroundColor: '#00a1feff',
@@ -77,7 +78,7 @@ const styles = StyleSheet.create({
     fontSize: 30,
     textAlign: 'center',
   },
-  logo: {
+  dinheiro: {
     marginBottom: 35,
     height: '20%',
     width: '35%'

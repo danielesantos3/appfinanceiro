@@ -30,7 +30,7 @@ export default function Investimento() {
 
   return (
     <View style={styles.bloco}>
-      <Image source={require('../assets/img/logo.png')} style={styles.logo} />
+   <Image source={require('../img/dinheiro.png')} style={styles.dinheiro} />
       <Text style={styles.text}>Investimentos</Text>
 
       <Text style={styles.label}>Valor de Investimento inicial:</Text>
@@ -93,7 +93,7 @@ const styles = StyleSheet.create({
     fontSize: 20,
     textAlign: 'center',
   },
-  logo: {
+  dinheiro: {
     marginBottom: 35,
     height: '20%',
     width: '35%'
